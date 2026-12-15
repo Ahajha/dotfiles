@@ -5,7 +5,7 @@ set -euo pipefail
 
 readonly bazelisk_version=1.29.0
 readonly buildifier_version=10.1.0
-readonly starpls_version=0.1.25
+readonly starpls_version=0.1.26
 
 if [[ "$(uname -ms)" == "Linux x86_64" ]]; then
     readonly arch="linux-amd64"
